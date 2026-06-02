@@ -1,0 +1,8 @@
+{
+  "name": "AutoClick Controller",
+  "description": "Gamepad AutoClicker interface with advanced profiles, Turbo, Hold and gamepad mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
